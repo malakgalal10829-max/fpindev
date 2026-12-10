@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 7%;
+    position: relative;
+}
+
+/* Logo */
+
+.logo h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+
+    padding: 10px 15px;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    background-color: #eee;
+}
+
+/* Hamburger */
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Dropdown */
+
+.dropdown {
+    display: none;
+
+    position: absolute;
+    top: 75px;
+    right: 7%;
+
+    flex-direction: column;
+    gap: 5px;
+
+    background-color: #e5e5e5;
+    padding: 12px;
+
+    border-radius: 12px;
+    min-width: 160px;
+}
+
+.dropdown a {
+    text-decoration: none;
+    color: #333;
+
+    padding: 10px;
+    border-radius: 7px;
+
+    transition: 0.3s;
+}
+
+.dropdown a:hover {
+    background-color: #d0d0d0;
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    /* Hide button text */
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-item span {
+        display: none;
+    }
+
+    .nav-item {
+        padding: 10px;
+        font-size: 18px;
+    }
+
+    /* Show Hamburger */
+
+    .menu-icon {
+        display: block;
+    }
+
+    /* Show Dropdown when clicked */
+
+    #menu-toggle:checked ~ .dropdown {
+        display: flex;
+    }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 15px 4%;
+    }
+
+    .logo h2 {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-item {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .dropdown {
+        right: 4%;
+        top: 65px;
+    }
+
+}
